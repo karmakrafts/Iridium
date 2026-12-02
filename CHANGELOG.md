@@ -1,5 +1,7 @@
 ## [Unreleased]
 
+## [1.15.0]
+
 ### Changed
 
 - Updated to Gradle 9.9.3
